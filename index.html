@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <style>
+        #mapa {
+            position: relative;
+            width: 600px; /* ajustá según tu imagen */
+        }
+        .zona {
+            position: absolute;
+            cursor: pointer;
+            background-color: rgba(255, 0, 0, 0); /* invisible */
+        }
+    </style>
+</head>
+<body>
+
+<h2>Mapa Interactivo</h2>
+
+<div id="mapa">
+    <img src="mapa.png" width="600">
+
+    <!-- ZONA CORRECTA -->
+    <div class="zona" style="top: 200px; left: 150px; width: 80px; height: 80px;"
+         onclick="acierto()"></div>
+
+    <!-- ZONAS INCORRECTAS -->
+    <div class="zona" style="top: 100px; left: 300px; width: 80px; height: 80px;"
+         onclick="error1()"></div>
+
+    <div class="zona" style="top: 350px; left: 250px; width: 90px; height: 90px;"
+         onclick="error2()"></div>
+
+</div>
+
+<script>
+function acierto() {
+    alert("¡Pista encontrada! La clave es: 9X-ALFA");
+    window.location.href = "pregunta1.html"; // volver a la pregunta
+}
+
+function error1() {
+    alert("Acá no hay nada...");
+}
+
+function error2() {
+    alert("Zona equivocada...");
+}
+</script>
+
+</body>
+</html>
